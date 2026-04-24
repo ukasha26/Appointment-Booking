@@ -1,11 +1,1 @@
-*.log
-.DS_Store
-.env
-.env.*
-.vite
-dist
-node_modules
-coverage
-.idea
-.vscode
-Thumbs.db
+node_modules/ 
