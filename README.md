@@ -18,6 +18,11 @@ npm run build
 npm run preview
 ```
 
+## Vercel Deploy
+
+- Set `VITE_API_BASE_URL` to your deployed Laravel backend URL, for example `https://your-backend-domain.com/api`.
+- Keep the `vercel.json` rewrite so direct refreshes on routes like `/auth` and `/dashboard` keep working.
+
 ## Features
 
 - Patient Portal (browse doctors, book appointments)
